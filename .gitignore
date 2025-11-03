@@ -1,0 +1,11 @@
+pycache/
+
+*.pyc
+*.pyo
+*.csv
+*.xlsx
+*.json
+.idea/
+.vscode/
+
+UN_population/
